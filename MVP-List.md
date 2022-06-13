@@ -1,9 +1,9 @@
 # 1. Hosting on Heroku (06/17/2018)
-# 2. New account creation, login, and guest/demo login (06/17/2018, 2 days)
+# 2. New account/login/demo login (2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (saving pins)
-# 3. Pins ( 2 days)
+# 3. Pins (2 days)
 * Logged in users can save pins
 * Home Page and search functionality
 * Users can view their pins in profile.
