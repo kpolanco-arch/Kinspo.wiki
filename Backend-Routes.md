@@ -1,17 +1,17 @@
 ## HTML
-* GET / StaticPagesController#root
+* `GET / StaticPagesController#root`
 
 ## Boards
-* GET /api/boards/:id -show board
-* POST /api/boards -create new board
-* PATCH /api/boards/:id -edit a board
-* DELETE /api/boards/:id -delete a board
+* GET /api/boards/:id - show board
+* POST /api/boards - create new board
+* PATCH /api/boards/:id - edit a board
+* DELETE /api/boards/:id - delete a board
 
 ## Pins
-* GET /api/pins/:id -show pin
+* GET /api/pins/:id -s how pin
 * POST  /api/pins - create new pin
 * PATCH api/pins/:id - edit pin
-* DELETE api/pins/:id -delete pin
+* DELETE api/pins/:id - delete pin
 
 ## Session
 * POST /api/session - login
@@ -20,7 +20,7 @@
 ## Users
 * GET /api/users/:id - Shows user profile
 * POST /api/users - Sign up new profile 
-* PATCH /api/users/:id- Edit profile 
+* PATCH /api/users/:id - Edit profile 
 
 ## Follows
 * POST /api/users/:id/follows - follow user
